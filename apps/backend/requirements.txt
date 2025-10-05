@@ -1,0 +1,20 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+
+# AI/ML Dependencies (optional - install when ready to use models)
+# torch==2.1.2
+# transformers==4.36.2
+# accelerate==0.25.0
+# pillow==10.2.0
+# numpy==1.26.3
+# opencv-python==4.9.0.80
+
+# Database (optional)
+# psycopg2-binary==2.9.9
+# sqlalchemy==2.0.25
+
+# Vector search (optional)
+# pinecone-client==3.0.0
+# sentence-transformers==2.3.1

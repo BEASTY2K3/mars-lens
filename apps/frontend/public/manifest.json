@@ -1,0 +1,12 @@
+{
+  "name": "MarsLens - Multimodal AI Mars Explorer",
+  "short_name": "MarsLens",
+  "description": "Explore Mars with AI-powered multimodal interactions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#DC4C3E",
+  "icons": [],
+  "categories": ["education", "science", "utilities"],
+  "screenshots": []
+}

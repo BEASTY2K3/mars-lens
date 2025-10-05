@@ -1,0 +1,10 @@
+{
+  "name": "@marslens/backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python main.py",
+    "start": "uvicorn main:app --host 0.0.0.0 --port 8000"
+  },
+  "description": "MarsLens AI Backend - FastAPI server for AI model inference"
+}
